@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tasty Food - Reservation</title>
+
+<link rel="stylesheet" href="style .css">
+
+</head>
+
+
+<body>
+
+
+<header class="header">
+
+
+<a href="index.html" class="logo">
+🍽️ Tasty Food
+</a>
+
+
+
+<nav id="nav">
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="menu.html">
+Menu
+</a>
+
+
+<a href="contact .html">
+Reservation
+</a>
+
+
+</nav>
+
+
+
+<button class="menu-btn" onclick="toggleMenu()">
+☰
+</button>
+
+
+</header>
+
+
+
+
+
+<main>
+
+
+<section class="contact-section">
+
+
+<h2>
+Reserve Your Table
+</h2>
+
+
+<p>
+Book your table and enjoy our delicious meals.
+</p>
+
+
+
+<form>
+
+
+<label>
+Full Name
+</label>
+
+
+<input 
+type="text"
+placeholder="Enter your name"
+required>
+
+
+
+
+
+<label>
+Email Address
+</label>
+
+
+<input 
+type="email"
+placeholder="Enter your email"
+required>
+
+
+
+
+
+<label>
+Phone Number
+</label>
+
+
+<input
+type="tel"
+placeholder="Enter your phone number"
+required>
+
+
+
+
+
+<label>
+Reservation Date
+</label>
+
+
+<input
+type="date"
+required>
+
+
+
+
+
+<label>
+Number of Guests
+</label>
+
+
+<input
+type="number"
+min="1"
+max="20"
+placeholder="Number of guests"
+required>
+
+
+
+
+
+<label>
+Payment Method
+</label>
+
+
+
+<select id="payment" onchange="showPayment()" required>
+
+
+<option value="">
+Select Payment Method
+</option>
+
+
+<option value="Cash">
+Cash
+</option>
+
+
+<option value="Card">
+Credit Card
+</option>
+
+
+<option value="Online">
+Online Payment
+</option>
+
+
+
+</select>
+
+
+
+
+
+<div id="card-info" class="card-info">
+
+
+<input
+type="text"
+placeholder="Card Number">
+
+
+<input
+type="text"
+placeholder="Card Holder Name">
+
+
+<input
+type="text"
+placeholder="Expiry Date">
+
+
+<input
+type="password"
+placeholder="CVV">
+
+
+</div>
+
+
+
+
+
+<label>
+Special Requests
+</label>
+
+
+<textarea
+placeholder="Write your request..."
+required></textarea>
+
+
+
+
+<p>
+💳 Secure online payment available
+</p>
+
+
+
+
+<button type="submit" class="book-btn">
+
+Confirm Reservation
+
+</button>
+
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+<section class="location">
+
+
+<h2>
+Contact & Location
+</h2>
+
+
+
+<p>
+📍 Address: Nablus City, Palestine
+</p>
+
+
+<p>
+📞 Phone: +970 599 000000
+</p>
+
+
+<p>
+✉️ Email: tastyfood@gmail.com
+</p>
+
+
+<p>
+🕒 Opening Hours: 10:00 AM - 11:00 PM
+</p>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+© 2026 Tasty Food Restaurant | All Rights Reserved
+
+</p>
+
+
+</footer>
+
+
+
+
+<script src="script .js"></script>
+
+
+</body>
+
+
+</html>
